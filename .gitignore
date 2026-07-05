@@ -1,0 +1,5 @@
+.env
+*.local.json
+.jjz-session.local.json
+playwright-profile/
+node_modules/

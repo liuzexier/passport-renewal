@@ -1,0 +1,17 @@
+{
+  "name": "jjz-cli",
+  "version": "0.1.0",
+  "description": "CLI for submitting Beijing entry permit requests with runtime-provided credentials.",
+  "type": "module",
+  "bin": {
+    "jjz": "./bin/jjz.js"
+  },
+  "scripts": {
+    "start": "node ./bin/jjz.js",
+    "check": "node --check ./bin/jjz.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
