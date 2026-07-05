@@ -1,11 +1,16 @@
 {
-  "name": "jjz-cli",
+  "name": "@liuzexier/passport-renewal",
   "version": "0.1.0",
   "description": "CLI for submitting Beijing entry permit requests with runtime-provided credentials.",
   "type": "module",
   "bin": {
     "jjz": "./bin/jjz.js"
   },
+  "files": [
+    "bin",
+    "README.md",
+    "package.json"
+  ],
   "scripts": {
     "start": "node ./bin/jjz.js",
     "check": "node --check ./bin/jjz.js"
